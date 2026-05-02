@@ -4,7 +4,7 @@ import math
 import requests
 
 
-# ---------- INPUT HANDLER ----------
+#  INPUT HANDLER
 def get_float(prompt):
     while True:
         try:
@@ -13,7 +13,7 @@ def get_float(prompt):
             print("Enter a valid number like 7 or 7.5")
 
 
-# ---------- CALCULATOR ----------
+# CALCULATOR 
 def calculator():
     result = get_float("Enter first number: ")
     history = []
@@ -114,7 +114,7 @@ q  quit
         print("Result =", round(result, 2))
 
 
-# ---------- GENERIC CONVERTER ----------
+# GENERIC CONVERTER
 def convert_units(unit_dict, base_unit):
     value = get_float("Enter value: ")
     from_unit = input(f"From {list(unit_dict.keys())}: ").lower()
@@ -130,7 +130,7 @@ def convert_units(unit_dict, base_unit):
     print("Converted =", round(result, 4))
 
 
-# ---------- CONVERTERS ----------
+# CONVERTERS 
 def length_converter():
     units = {
         "km": 1000, "m": 1, "cm": 0.01,
@@ -223,7 +223,7 @@ def currency_converter():
     print(f"{amount} {f} = {round(result, 2)} {t}")
 
 
-# ---------- MENU ----------
+# MENU 
 def main():
     while True:
         choice = input("""
